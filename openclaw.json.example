@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "defaults": {
+      "workspace": "C:\\Users\\你的用户名\\.openclaw\\workspace",
+      "model": {
+        "primary": "bailian/qwen3.5-plus"
+      },
+      "models": {
+        "openai/gpt-4o-mini": {}
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "password",
+      "password": "YOUR_PASSWORD_HERE"
+    },
+    "port": 18789,
+    "bind": "lan",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    },
+    "controlUi": {
+      "allowedOrigins": [
+        "http://localhost:18789",
+        "http://127.0.0.1:18789"
+      ]
+    },
+    "nodes": {
+      "denyCommands": [
+        "camera.snap",
+        "camera.clip",
+        "screen.record",
+        "contacts.add",
+        "calendar.add",
+        "reminders.add",
+        "sms.send",
+        "sms.search"
+      ]
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "full"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "openai": {
+        "apiKey": "",
+        "baseUrl": "https://api.openai.com/v1",
+        "models": [
+          {
+            "id": "gpt-4o-mini",
+            "name": "GPT-4o Mini"
+          }
+        ]
+      },
+      "bailian": {
+        "apiKey": "YOUR_BAILIAN_API_KEY_HERE",
+        "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "models": [
+          {
+            "id": "qwen3.5-plus",
+            "name": "Qwen3.5-Plus"
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "openai": {
+        "enabled": true
+      }
+    }
+  }
+}

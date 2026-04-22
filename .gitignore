@@ -1,0 +1,17 @@
+# OpenClaw 配置文件（包含 API Key 和密码）
+openclaw.json
+
+# 环境变量文件
+.env
+.env.local
+
+# 数据文件夹（生成的周报）
+data/
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+Desktop.ini
